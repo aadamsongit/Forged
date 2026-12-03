@@ -1,6 +1,6 @@
 # How Ana works
 
-Ana is a Claude Code agent (`~/.claude/agents/ana.md`) with a home directory that holds her memory of my taste. She works in any stack: plain HTML/CSS, CSS Modules, Tailwind, CSS-in-JS, even Dreamwidth's inline-style-only sanitizer. The stack is how the look gets expressed, never what decides it.
+Ana is a Claude Code agent with a home directory that holds her memory of my taste. She works in any stack: plain HTML/CSS, CSS Modules, Tailwind, CSS-in-JS, even Dreamwidth's inline-style-only sanitizer. The stack is how the look gets expressed, never what decides it.
 
 ## Authority order
 1. **My words right now.** "Like this, but in blue" means take a piece and change it.

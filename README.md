@@ -2,10 +2,6 @@
   <img src="assets/banner.svg" width="100%" alt="Context-Aware Design Portfolio">
 </p>
 
-<h1 align="center">Context-Aware Design Portfolio</h1>
-
-<p align="center"><b>Shipped work. Hard numbers. A design agent built to carry the look.</b></p>
-
 <p align="center">Context-aware frontend and agentic engineering: the work, the design patterns behind it,<br>and Ana, the design agent built to carry them across projects.</p>
 
 <p align="center">
@@ -110,7 +106,7 @@ Full list: [design/patterns.md](design/patterns.md)
 
 > A headless eval harness runs each case as a fresh Claude Code session and grades two things: the **trail** (which files were opened, in what order) and the **edited files** themselves.
 
-> She works in any stack: plain HTML/CSS, CSS Modules, Tailwind, CSS-in-JS, even Dreamwidth's inline-style-only sanitizer. The stack is how the look gets expressed, never what decides it.
+> Ana works in any stack: plain HTML/CSS, CSS Modules, Tailwind, CSS-in-JS, even Dreamwidth's inline-style-only sanitizer. The stack is how the look gets expressed, never what decides it.
 
 | Path | What's inside |
 |---|---|
@@ -122,4 +118,4 @@ Full list: [design/patterns.md](design/patterns.md)
 
 <br>
 
-<p align="center"><sub>No app code and no deployed site, by design (see <a href="SPEC.md">SPEC</a>). Artwork is SVG set in Cormorant Garamond (<a href="assets/fonts/OFL.txt">SIL Open Font License</a>).</sub></p>
+<p align="center"><sub>Artwork is SVG set in Cormorant Garamond (<a href="assets/fonts/OFL.txt">SIL Open Font License</a>).</sub></p>
