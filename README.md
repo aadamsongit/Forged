@@ -1,4 +1,4 @@
-# Amber Adamson · Portfolio
+# Context-Aware Design Portfolio
 
 Context-aware frontend and agentic engineering: the work, the design patterns behind it, and Ana, the design agent I built to carry them across projects.
 
