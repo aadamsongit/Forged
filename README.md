@@ -1,16 +1,14 @@
-# Amber Adamson
+# Amber Adamson · Portfolio
 
-**Frontend and agentic engineer** · React / Next.js / TypeScript
+Context-aware frontend and agentic engineering: the work, the design patterns behind it, and Ana, the design agent I built to carry them across projects.
 
-I build context-aware UI and the AI agents that help build it: Claude Code agents with real architecture (model routing, deterministic vs. judgment checks, failure-mode playbooks), spec-driven workflows, and production React/Next.js backed by real test suites. I'm an open-source contributor (Dreamwidth), and I evaluate frontier model output professionally, so I know what good AI-written code looks like and where it breaks.
+## Highlights
 
-## Ana
-
-Ana is a context-aware UI/UX agent I designed and built for founder Ben Chi's team, alongside a Git session-hygiene agent. Orchestrator + subagent architecture with Audit, Feature, and Debug modes and scope-aware model routing (Sonnet by default, Opus for large audits, Haiku for memory writes). Deterministic checks are separate from confidence-rated judgment findings, with a strict memory policy so Ana keeps only confirmed preferences.
-
-In December 2026 I rebuilt Ana from a Tailwind auditor into an any-stack design agent: she detects the stack (Tailwind, CSS Modules, plain HTML, sanitized Dreamwidth HTML), reads a cross-project design-taste spec, builds from a named reference, renders and compares before showing, and writes approvals and rejections back.
-
-This repo is the spec-first home for that work: how Ana works, the design patterns she builds from, and the projects behind them.
+- **Ana:** a context-aware UI/UX agent for Claude Code. Orchestrator + subagent architecture with Audit, Feature, and Debug modes and scope-aware model routing. Rebuilt in December 2026 into an any-stack design agent that builds from a named reference and renders and compares before showing anything. [How Ana works](ana/README.md)
+- **CareHive:** sole engineer on a pre-seed startup's frontend rebuild. A video hero pipeline (FFmpeg, AWS S3, CloudFront) cut media size ~50% and took Lighthouse from 70/83/96/91 to 99/100/100/100.
+- **Dance Chives:** owned UI features end-to-end in Next.js/TypeScript with the founder: an optimistic-UI "save events" system, a reporting modal, and an image background tool. Removed 400+ lines of dead code.
+- **Hashle:** 50 Vitest tests including axe-core accessibility checks, 24 Playwright E2E tests across Chromium, Firefox, and WebKit, and 100/100 Lighthouse on Performance and Accessibility.
+- **Dreamwidth (open source):** traced why modern CSS breaks on the platform to its Perl sanitizers and published cited reference docs, plus a Python validator that mirrors the CSS cleaner's rules.
 
 ---
 
