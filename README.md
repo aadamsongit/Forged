@@ -118,4 +118,4 @@ Full list: [design/patterns.md](design/patterns.md)
 
 <br>
 
-<p align="center"><sub>© 2026. All rights reserved (<a href="LICENSE">LICENSE</a>). Artwork is SVG set in Michroma and Cormorant Garamond (SIL Open Font License: <a href="assets/fonts/OFL-Michroma.txt">Michroma</a>, <a href="assets/fonts/OFL.txt">Cormorant</a>).</sub></p>
+<p align="center"><sub><a href="LICENSE">MIT License</a>. Artwork is SVG set in Michroma and Cormorant Garamond (SIL Open Font License: <a href="assets/fonts/OFL-Michroma.txt">Michroma</a>, <a href="assets/fonts/OFL.txt">Cormorant</a>).</sub></p>
