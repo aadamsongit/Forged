@@ -118,4 +118,4 @@ Full list: [design/patterns.md](design/patterns.md)
 
 <br>
 
-<p align="center"><sub>Artwork is SVG set in Cormorant Garamond (<a href="assets/fonts/OFL.txt">SIL Open Font License</a>).</sub></p>
+<p align="center"><sub>Artwork is SVG set in Michroma and Cormorant Garamond (SIL Open Font License: <a href="assets/fonts/OFL-Michroma.txt">Michroma</a>, <a href="assets/fonts/OFL.txt">Cormorant</a>).</sub></p>
