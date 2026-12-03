@@ -1,12 +1,16 @@
-# Ana — a context-aware design agent, and the portfolio it learns from
+# Amber Adamson
 
-**Amber Adamson** · Frontend + agentic engineer · React / Next.js / TypeScript
+**Frontend and agentic engineer** · React / Next.js / TypeScript
 
-Most AI-built sites look the same. Ana exists so mine don't.
+I build context-aware UI and the AI agents that help build it: Claude Code agents with real architecture (model routing, deterministic vs. judgment checks, failure-mode playbooks), spec-driven workflows, and production React/Next.js backed by real test suites. I'm an open-source contributor (Dreamwidth), and I evaluate frontier model output professionally, so I know what good AI-written code looks like and where it breaks.
 
-Ana is a Claude Code agent I designed and use for all design and UI work. She doesn't reach for templates: she builds from **my** design references, learns my taste from every approval and rejection, and renders her work and compares it to the reference before she shows me anything. Context decides the look. The same person in different contexts looks different on purpose.
+## Ana
 
-This repo is the spec-first home for that work: how Ana is built, the design patterns she works from, and the projects behind them. No code yet, by design. The next slices get built here, in the open, with an AI coding assistant in the terminal.
+Ana is a context-aware UI/UX agent I designed and built for founder Ben Chi's team, alongside a Git session-hygiene agent. Orchestrator + subagent architecture with Audit, Feature, and Debug modes and scope-aware model routing (Sonnet by default, Opus for large audits, Haiku for memory writes). Deterministic checks are separate from confidence-rated judgment findings, with a strict memory policy so Ana keeps only confirmed preferences.
+
+In December 2026 I rebuilt Ana from a Tailwind auditor into an any-stack design agent: she detects the stack (Tailwind, CSS Modules, plain HTML, sanitized Dreamwidth HTML), reads a cross-project design-taste spec, builds from a named reference, renders and compares before showing, and writes approvals and rejections back.
+
+This repo is the spec-first home for that work: how Ana works, the design patterns she builds from, and the projects behind them.
 
 ---
 
@@ -28,4 +32,4 @@ This repo is the spec-first home for that work: how Ana is built, the design pat
 
 ## Status
 
-Active. Next slice: Ana's public pattern library, then the portfolio site itself, designed through Ana.
+Active.
